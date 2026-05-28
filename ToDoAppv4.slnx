@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Dataibrary/Dataibrary.csproj" Id="5e47c2c3-de10-4536-b647-5845141bd367" />
+  <Project Path="TodoApi/TodoApi.csproj" Id="4edc67be-417f-4635-a19f-a50480be45d3" />
+  <Project Path="ToDoDB/ToDoDB.sqlproj" Id="acd2d3ad-b728-442b-bff0-35de7d3ceab9">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
