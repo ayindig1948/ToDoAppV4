@@ -4,3 +4,17 @@ GET {{TodoApi_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{TodoApi_HostAddress}}/api/ai/status
+Accept: application/json
+
+###
+
+POST {{TodoApi_HostAddress}}/api/ai/tasks/suggest
+Content-Type: application/json
+
+{
+  "goal": "Plan a birthday party for 20 people"
+}
+
+###

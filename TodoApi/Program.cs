@@ -32,6 +32,7 @@ try
     builder.Services.AddAutoMapper((cfg => cfg.AddProfile<WorkerProfile>()));
 
     builder.AddLoggingSer(); 
+    builder.AddAiServices();
     var app = builder.Build();  
     // Configure the HTTP request pipeline.
     if (app.Environment.IsDevelopment())
@@ -54,6 +55,7 @@ try
     });
 
     app.UseHttpsRedirection();
+    app.UseRateLimiter();
     app.UseOutputCache();
    
     app.MapGet("/hello", getNumber).CacheOutput(cache =>
@@ -63,6 +65,7 @@ try
     });
     app.MapHealthChecksUIRout();
     app.MapDataEndPoints();
+    app.MapAiEndPoints();
 
     app.Run();
     
